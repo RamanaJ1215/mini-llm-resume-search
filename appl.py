@@ -7,7 +7,7 @@ from numpy.linalg import norm
 from dotenv import load_dotenv
 from openai import OpenAI
 
-# Ensure UTF-8 output for proper terminal rendering
+# Ensure UTF-8 output for proper terminal rendering,
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
 # Load environment variables
