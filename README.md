@@ -1,4 +1,4 @@
-# 🤖 Mini LLM Resume Search
+# 🤖 Mini LLM Resume Search..
 
 A terminal-based AI tool that allows you to ask questions about your resume using OpenAI embeddings + GPT-4. It’s a simple RAG (Retrieval-Augmented Generation) project that loads your resume, chunks it, embeds it, finds the best match, and answers your questions smartly.
 
